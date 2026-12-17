@@ -47,4 +47,39 @@ Exception Kab aata hai? Example
 . try-except-finally Exception ke baad bhi cleanup code chalana.
 
 
- 
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+
+1.  raise Keyword
+--> Raise is used to manually trigger exceptions in Python.
+
+--> It is useful for custom error messages and validations.
+
+      [  raise ExceptionType("Custom error message")  ]
+
+--> raise keyword ka use Python mein manually exception generate karne ke liye hota hai.
+
+--> Jab kisi condition ke true hone par aap khud error dena chahte hain, tab raise use kar sakte hain.
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+
+2.  assert Keyword
+--> assert is used for debugging by checking conditions.
+
+--> If the condition is False, it raises an AssertionError.
+
+      [ assert condition, "Error message (optional)"  ]
+
+--> assert keyword ka use kisi condition ko check karne ke liye hota hai. Yeh debugging aur assumptions validate karne mein helpful hai.
+
+--> Agar condition True hai, to program aage execute hota hai. Agar condition False hai, to Python AssertionError raise karta hai.
+
+
+
+* raise → Manually triggers exceptions.
+
+* assert → Debugging tool to validate conditions.
+
+* raise is used for handling runtime errors, while assert is for debugging.
